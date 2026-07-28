@@ -20,9 +20,10 @@ My research interests lie at the intersection of the business and social values 
 1. Green IS/IT
 	1. Kim, J.\*, **Park, J.**\*, and Dedrick, J., 2025. "An Empirical Investigation of Cloud Computing and Environmental Performance of Nations: Implications for Shared Responsibility in Cloud Computing," ***Journal of the Association for Information Systems*** (26:5), pp.1239-1267. (\* Equal Contribution) [[PAPER][JAIS25-1]]
 		* Special Issue on "Digital Responsibility"
+    * [JAIS Best Paper Honorable Mention (Runner-up Award) for 2025][Award-1]
 	2. **Park, J.**, Han, K., and Lee, B., 2023. “Green Cloud? An Empirical Analysis of Cloud Computing and Energy Efficiency,” ***Management Science*** (69:3), pp.1639-1664. [[PAPER][MS22-1]][[SSRN][MS22-2]]
 		* Featured by the UNCG Bryan School's Magazine ([Article][MS22-3])
-		* [Best Journal Paper in Green IS 2023][Award-1]
+		* [Best Journal Paper in Green IS 2023][Award-2]
 
 2. Societal Impacts of IS/IT
 	1. Mohammed, F., Dissanayake, I., **Park, J.**, Singh, R., and Dedrick, J., 2026. "Signaling Strategies in Supply-Driven Online Labor Markets: A Signal Portfolio Perspective," ***Journal of the Association for Information Systems***, forthcoming. [[PAPER][JAIS26-1]]
@@ -34,19 +35,20 @@ My research interests lie at the intersection of the business and social values 
 	4. **Park, J.**, Pang, M.S., Kim, J., and Lee, B., 2021. "The Deterrent Effect of Ride-Sharing on Sexual Assault and Investigation of Situational Contingencies," ***Information Systems Research*** (32:2), pp.497-516. [[PAPER][ISR21-1]][[SSRN][ISR21-2]]
 		* Non-technical summary ([Article in TechCrunch][ISR21-3])
 		* Featured by INFORMS ([Press Release][ISR21-4]) ([INFORMS Podcast][ISR21-5])
-		* Recognized by ISR editorial ([Gopal et al. 2024][Award-2]) as a good example of using econometrics to validate theory
+		* Recognized by ISR editorial ([Gopal et al. 2024][Award-3]) as a good example of using econometrics to validate theory
 	5. **Park, J.**, Cho, D., Lee, J.K. and Lee, B., 2019. “The Economics of Cybercrime: The Role of Broadband and Socioeconomic Status,” *ACM Transactions on Management Information Systems* (10:4), pp.1-23. [[PAPER][TMIS21-1]]
 
 3. IT Value
 	1. **Park, J.** and Han, K., 2025. “Returns to Cloud Computing Investment: The Role of Environmental Uncertainty,” *Korean Management Review*, (54:6), pp.1851-1875. [[PAPER][KMR25-1]]
-		* Best Paper Award in the Journal
+		* Best Paper Award for 2025
 	2. **Park, J.**, Son, Y., and Angst, C., 2023. “The Value of Centralized IT in Building Resilience During Crises: Evidence from U.S. Higher Education’s Transition to Emergency Remote Teaching,” ***MIS Quarterly*** (47:1), pp.451-482. [[PAPER][MISQ23-1]]
 		* Special Issue on "Digital Resilience"
 		* Non-technical summary published in LSE Business Review [[Article][MISQ23-2]]
 	3. Gong, F., **Park, J.**, and Cao, Y., 2022. “The Impact of IT Spillovers on Technical Efficiency: The Role of IT Intensity and Supply Chain Relationships,” *Information & Management* (59:2), pp.103589. [[PAPER][I&M21-1]]
 
-[Award-1]: https://communities.aisnet.org/siggreen/awards/winners
-[Award-2]: https://pubsonline.informs.org/doi/10.1287/isre.2024.editorial.v35.n3
+[Award-1]: https://www.linkedin.com/posts/monideepa-tarafdar-302689_jais-ais-responsibleai-share-7486316140135288834-zpYw/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACiQRS0B7cAUzC-eSlAwFNPw5TCcOTtrM4g
+[Award-2]: https://communities.aisnet.org/siggreen/awards/winners
+[Award-3]: https://pubsonline.informs.org/doi/10.1287/isre.2024.editorial.v35.n3
 [MS22-1]:  https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2022.4442
 [MS22-2]:  https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4068114
 [MS22-3]:  https://bryanbusinessreport.uncg.edu/corporate-sustainabilitys-silver-lining/
