@@ -33,7 +33,7 @@ toc_icon: "bookmark"
 
 ## Honors and Awards
 * JAIS Best Paper Honorable Mention (Runner-up Award) for 2025, Journal of the Association for Information Systems (JAIS), 2026
-* Best Paper Award for 2025, Korean Management Review, 2026
+* KMR Best Paper Award for 2025, Korean Management Review (KMR), 2026
 * Best Paper Award, International Conference on Electronic Commerce (ICEC), 2025
 * Outstanding Reviewer, Americas Conference on Information Systems (AMCIS), 2025
 * Best Student Paper Award Runner-up, KrAIS Summer Workshop, 2025
