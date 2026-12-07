@@ -29,7 +29,7 @@ toc_icon: "bookmark"
 * Associate Editor, *Decision Sciences Journal* (2026 - Present)
 * Associate Editor, *Decision Support Systems* (2024 - Present)
 * Associate Editor, *Information & Management* (2023 - Present)
-
+* Editorial Review Board, *Journal of the Association for Information Systems* (2027 - Present)
 
 ## Honors and Awards
 * Best Paper Honorable Mention (Runner-up Award) for 2025, Journal of the Association for Information Systems (JAIS), 2026
